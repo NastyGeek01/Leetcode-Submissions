@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0015-3sum) |
+| [0567-permutation-in-string](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
 | ------- |
@@ -22,12 +23,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0567-permutation-in-string) |
 ## String
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0567-permutation-in-string) |
 ## Sliding Window
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
