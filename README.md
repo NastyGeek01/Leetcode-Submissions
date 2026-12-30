@@ -18,4 +18,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0015-3sum) |
+## Hash Table
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0424-longest-repeating-character-replacement) |
+## String
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0424-longest-repeating-character-replacement) |
+## Sliding Window
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
