@@ -28,11 +28,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0567-permutation-in-string) |
+| [0981-time-based-key-value-store](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0981-time-based-key-value-store) |
 ## String
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0567-permutation-in-string) |
+| [0981-time-based-key-value-store](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0981-time-based-key-value-store) |
 ## Sliding Window
 |  |
 | ------- |
@@ -45,8 +47,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0074-search-a-2d-matrix) |
 | [0704-binary-search](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0875-koko-eating-bananas) |
+| [0981-time-based-key-value-store](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0981-time-based-key-value-store) |
 ## Matrix
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0074-search-a-2d-matrix) |
+## Design
+|  |
+| ------- |
+| [0981-time-based-key-value-store](https://github.com/NastyGeek01/Leetcode-Submissions/tree/master/0981-time-based-key-value-store) |
 <!---LeetCode Topics End-->
